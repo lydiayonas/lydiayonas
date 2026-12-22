@@ -25,6 +25,10 @@ A web development project. Landing page for a startup campany.
 Online Bookstore
 A university team project focused on an online shopping experience.
 
+Business Marketplace
+Internship Project | Full-Stack Web Development
+A web-based platform designed to connect business owners who want to sell their businesses with potential buyers.
+
 
 
  My current goals
